@@ -1,5 +1,34 @@
 [
   {
+    "id": "2026-12-02_XLE_Opening Surge",
+    "date": "2026-12-02",
+    "ticker": "XLE",
+    "method": "Opening Surge",
+    "entry_price": 63.9,
+    "target_price": 65.24,
+    "stop_loss": 63.23,
+    "score": 55.0,
+    "holding_period_days": 1,
+    "holding_period_raw": "30분~1시간",
+    "rsi": 58.3,
+    "adx": 35.4,
+    "kalman_predicted_price": null,
+    "score_breakdown": {
+      "pm_momentum": 4,
+      "news_catalyst": 3,
+      "volume_surge": 0,
+      "gap_setup": 0,
+      "squeeze_release": 12.5,
+      "relative_strength": 0,
+      "adx": 12.5,
+      "stochastic": 23.0
+    },
+    "outcome": "pending",
+    "exit_price": null,
+    "exit_date": null,
+    "return_pct": null
+  },
+  {
     "id": "2026-12-01_HONA_Long-term",
     "date": "2026-12-01",
     "ticker": "HONA",
@@ -6454,26 +6483,6 @@
     "exit_price": null,
     "exit_date": null,
     "return_pct": null
-  },
-  {
-    "id": "2026-09-02_TJX_Legacy",
-    "date": "2026-09-02",
-    "ticker": "TJX",
-    "method": "Legacy",
-    "entry_price": 131.31,
-    "target_price": 137.44,
-    "stop_loss": 125.18,
-    "score": null,
-    "holding_period_days": 10,
-    "holding_period_raw": "1-2주 (극단적 과매도, 빠른 반등 기대)",
-    "rsi": 11.4,
-    "adx": 64.6,
-    "kalman_predicted_price": 129.56,
-    "score_breakdown": null,
-    "outcome": "loss",
-    "exit_price": 125.18,
-    "exit_date": "2026-09-11",
-    "return_pct": -4.67
   },
   {
     "id": "2026-09-02_NOW_Long-term",
