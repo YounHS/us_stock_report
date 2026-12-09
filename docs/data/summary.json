@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-08 07:18:57",
-  "total_recommendations": 219,
-  "pending_count": 172,
-  "evaluated_count": 47,
+  "generated_at": "2026-12-09 06:13:24",
+  "total_recommendations": 220,
+  "pending_count": 174,
+  "evaluated_count": 46,
   "overall": {
-    "count": 47,
+    "count": 46,
     "win_count": 3,
-    "loss_count": 44,
-    "win_rate": 6.4,
+    "loss_count": 43,
+    "win_rate": 6.5,
     "avg_return": NaN,
     "best_return": 2.06,
     "worst_return": -10.03,
-    "profit_factor": 0.07,
+    "profit_factor": 0.08,
     "total_return": NaN,
     "win_streak": 1,
     "loss_streak": 39
@@ -44,15 +44,15 @@
       "loss_streak": 0
     },
     "Legacy": {
-      "count": 11,
+      "count": 10,
       "win_count": 2,
-      "loss_count": 9,
-      "win_rate": 18.2,
-      "avg_return": -4.58,
+      "loss_count": 8,
+      "win_rate": 20.0,
+      "avg_return": -4.45,
       "best_return": 2.06,
       "worst_return": -10.03,
-      "profit_factor": 0.07,
-      "total_return": -50.43,
+      "profit_factor": 0.08,
+      "total_return": -44.49,
       "win_streak": 1,
       "loss_streak": 6
     }
@@ -72,16 +72,12 @@
   },
   "cumulative_returns": [
     {
-      "date": "2026-09-09",
-      "cumulative_return": -5.94
-    },
-    {
       "date": "2026-09-10",
-      "cumulative_return": -3.93
+      "cumulative_return": 2.01
     },
     {
       "date": "2026-09-11",
-      "cumulative_return": -7.16
+      "cumulative_return": -1.22
     },
     {
       "date": "2026-09-15",
