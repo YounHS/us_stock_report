@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-19 00:55:57",
-  "total_recommendations": 226,
-  "pending_count": 184,
-  "evaluated_count": 42,
+  "generated_at": "2026-12-22 02:54:38",
+  "total_recommendations": 220,
+  "pending_count": 177,
+  "evaluated_count": 43,
   "overall": {
-    "count": 42,
-    "win_count": 1,
-    "loss_count": 41,
-    "win_rate": 2.4,
+    "count": 43,
+    "win_count": 4,
+    "loss_count": 39,
+    "win_rate": 9.3,
     "avg_return": NaN,
-    "best_return": 0.03,
+    "best_return": 8.73,
     "worst_return": -16.49,
-    "profit_factor": 0.0,
+    "profit_factor": 0.22,
     "total_return": NaN,
     "win_streak": 1,
-    "loss_streak": 38
+    "loss_streak": 36
   },
   "by_method": {
     "Enhanced": {
-      "count": 34,
+      "count": 33,
       "win_count": 0,
-      "loss_count": 34,
+      "loss_count": 33,
       "win_rate": 0.0,
       "avg_return": NaN,
       "best_return": NaN,
@@ -28,7 +28,7 @@
       "profit_factor": 0,
       "total_return": NaN,
       "win_streak": 0,
-      "loss_streak": 34
+      "loss_streak": 33
     },
     "Kalman": {
       "count": 1,
@@ -44,37 +44,33 @@
       "loss_streak": 0
     },
     "Legacy": {
-      "count": 6,
-      "win_count": 0,
-      "loss_count": 6,
-      "win_rate": 0.0,
-      "avg_return": -8.59,
-      "best_return": -0.28,
+      "count": 8,
+      "win_count": 3,
+      "loss_count": 5,
+      "win_rate": 37.5,
+      "avg_return": -4.99,
+      "best_return": 8.73,
       "worst_return": -16.49,
-      "profit_factor": 0.0,
-      "total_return": -51.52,
-      "win_streak": 0,
-      "loss_streak": 6
+      "profit_factor": 0.22,
+      "total_return": -39.89,
+      "win_streak": 3,
+      "loss_streak": 5
     }
   },
   "rolling_30d": {
-    "count": 2,
-    "win_count": 0,
-    "loss_count": 2,
-    "win_rate": 0.0,
-    "avg_return": NaN,
-    "best_return": -1.05,
+    "count": 3,
+    "win_count": 2,
+    "loss_count": 1,
+    "win_rate": 66.7,
+    "avg_return": 0.52,
+    "best_return": 2.14,
     "worst_return": -1.05,
-    "profit_factor": 0.0,
-    "total_return": NaN,
-    "win_streak": 0,
-    "loss_streak": 2
+    "profit_factor": 2.5,
+    "total_return": 1.57,
+    "win_streak": 1,
+    "loss_streak": 1
   },
   "cumulative_returns": [
-    {
-      "date": "2026-09-22",
-      "cumulative_return": NaN
-    },
     {
       "date": "2026-09-24",
       "cumulative_return": NaN
@@ -220,11 +216,23 @@
       "cumulative_return": NaN
     },
     {
+      "date": "2026-11-19",
+      "cumulative_return": NaN
+    },
+    {
       "date": "2026-11-20",
       "cumulative_return": NaN
     },
     {
+      "date": "2026-11-28",
+      "cumulative_return": NaN
+    },
+    {
       "date": "2026-12-02",
+      "cumulative_return": NaN
+    },
+    {
+      "date": "2026-12-05",
       "cumulative_return": NaN
     }
   ]
