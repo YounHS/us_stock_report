@@ -1,5 +1,37 @@
 [
   {
+    "id": "2026-12-24_CNC_Long-term",
+    "date": "2026-12-24",
+    "ticker": "CNC",
+    "method": "Long-term",
+    "entry_price": NaN,
+    "target_price": NaN,
+    "stop_loss": NaN,
+    "score": 44.0,
+    "holding_period_days": 63,
+    "holding_period_raw": "1-3개월 (추세 추종 전략)",
+    "rsi": 56.2,
+    "adx": 30.9,
+    "kalman_predicted_price": NaN,
+    "score_breakdown": {
+      "rsi_score": 8.0,
+      "macd_score": 7,
+      "bollinger_score": 0,
+      "volume_score": 4,
+      "adx_score": 15.0,
+      "relative_strength_score": 0,
+      "week52_score": 0,
+      "kalman_score": 0,
+      "obv_score": 8.0,
+      "stochastic_score": 0,
+      "squeeze_score": 2
+    },
+    "outcome": "pending",
+    "exit_price": null,
+    "exit_date": null,
+    "return_pct": null
+  },
+  {
     "id": "2026-12-23_ABBV_Enhanced",
     "date": "2026-12-23",
     "ticker": "ABBV",
@@ -1058,10 +1090,10 @@
     "adx": 65.1,
     "kalman_predicted_price": 183.12,
     "score_breakdown": null,
-    "outcome": "pending",
-    "exit_price": null,
-    "exit_date": null,
-    "return_pct": null
+    "outcome": "expired_loss",
+    "exit_price": 175.41,
+    "exit_date": "2026-12-22",
+    "return_pct": -7.18
   },
   {
     "id": "2026-12-08_CTSH_Long-term",
@@ -6578,37 +6610,6 @@
     "exit_price": null,
     "exit_date": null,
     "return_pct": null
-  },
-  {
-    "id": "2026-09-24_ALL_Enhanced",
-    "date": "2026-09-24",
-    "ticker": "ALL",
-    "method": "Enhanced",
-    "entry_price": NaN,
-    "target_price": NaN,
-    "stop_loss": NaN,
-    "score": 33.0,
-    "holding_period_days": 15,
-    "holding_period_raw": "2-3주 (평균회귀 전략)",
-    "rsi": 24.35,
-    "adx": 24.52,
-    "kalman_predicted_price": NaN,
-    "score_breakdown": {
-      "rsi_score": 12,
-      "volume_score": 10.0,
-      "adx_score": 12.0,
-      "macd_score": 3,
-      "bollinger_score": 0,
-      "relative_strength_score": 0,
-      "week52_score": 0,
-      "obv_score": -4,
-      "stochastic_score": 0,
-      "squeeze_score": 0
-    },
-    "outcome": "expired_loss",
-    "exit_price": 239.6,
-    "exit_date": "2026-10-15",
-    "return_pct": NaN
   },
   {
     "id": "2026-09-24_HUBB_Long-term",

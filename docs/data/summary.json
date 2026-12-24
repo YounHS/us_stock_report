@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23 01:49:35",
+  "generated_at": "2026-12-24 02:00:20",
   "total_recommendations": 224,
   "pending_count": 181,
   "evaluated_count": 43,
@@ -11,16 +11,16 @@
     "avg_return": NaN,
     "best_return": 8.73,
     "worst_return": -16.49,
-    "profit_factor": 0.22,
+    "profit_factor": 0.19,
     "total_return": NaN,
     "win_streak": 1,
-    "loss_streak": 36
+    "loss_streak": 35
   },
   "by_method": {
     "Enhanced": {
-      "count": 33,
+      "count": 32,
       "win_count": 0,
-      "loss_count": 33,
+      "loss_count": 32,
       "win_rate": 0.0,
       "avg_return": NaN,
       "best_return": NaN,
@@ -28,7 +28,7 @@
       "profit_factor": 0,
       "total_return": NaN,
       "win_streak": 0,
-      "loss_streak": 33
+      "loss_streak": 32
     },
     "Kalman": {
       "count": 1,
@@ -44,37 +44,33 @@
       "loss_streak": 0
     },
     "Legacy": {
-      "count": 8,
+      "count": 9,
       "win_count": 3,
-      "loss_count": 5,
-      "win_rate": 37.5,
-      "avg_return": -4.99,
+      "loss_count": 6,
+      "win_rate": 33.3,
+      "avg_return": -5.23,
       "best_return": 8.73,
       "worst_return": -16.49,
-      "profit_factor": 0.22,
-      "total_return": -39.89,
+      "profit_factor": 0.19,
+      "total_return": -47.07,
       "win_streak": 3,
       "loss_streak": 5
     }
   },
   "rolling_30d": {
-    "count": 3,
+    "count": 4,
     "win_count": 2,
-    "loss_count": 1,
-    "win_rate": 66.7,
-    "avg_return": 0.52,
+    "loss_count": 2,
+    "win_rate": 50.0,
+    "avg_return": -1.4,
     "best_return": 2.14,
-    "worst_return": -1.05,
-    "profit_factor": 2.5,
-    "total_return": 1.57,
+    "worst_return": -7.18,
+    "profit_factor": 0.32,
+    "total_return": -5.61,
     "win_streak": 1,
     "loss_streak": 1
   },
   "cumulative_returns": [
-    {
-      "date": "2026-09-24",
-      "cumulative_return": NaN
-    },
     {
       "date": "2026-09-25",
       "cumulative_return": NaN
@@ -233,6 +229,10 @@
     },
     {
       "date": "2026-12-05",
+      "cumulative_return": NaN
+    },
+    {
+      "date": "2026-12-08",
       "cumulative_return": NaN
     }
   ]
