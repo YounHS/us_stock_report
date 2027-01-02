@@ -1,26 +1,26 @@
 {
-  "generated_at": "2027-01-01 02:14:17",
-  "total_recommendations": 222,
-  "pending_count": 181,
-  "evaluated_count": 41,
+  "generated_at": "2027-01-02 02:16:57",
+  "total_recommendations": 224,
+  "pending_count": 184,
+  "evaluated_count": 40,
   "overall": {
-    "count": 41,
+    "count": 40,
     "win_count": 7,
-    "loss_count": 34,
-    "win_rate": 17.1,
+    "loss_count": 33,
+    "win_rate": 17.5,
     "avg_return": NaN,
     "best_return": 8.73,
     "worst_return": -16.49,
     "profit_factor": 0.42,
     "total_return": NaN,
     "win_streak": 4,
-    "loss_streak": 29
+    "loss_streak": 28
   },
   "by_method": {
     "Enhanced": {
-      "count": 26,
+      "count": 25,
       "win_count": 0,
-      "loss_count": 26,
+      "loss_count": 25,
       "win_rate": 0.0,
       "avg_return": NaN,
       "best_return": NaN,
@@ -28,7 +28,7 @@
       "profit_factor": 0,
       "total_return": NaN,
       "win_streak": 0,
-      "loss_streak": 26
+      "loss_streak": 25
     },
     "Kalman": {
       "count": 1,
@@ -58,23 +58,19 @@
     }
   },
   "rolling_30d": {
-    "count": 4,
+    "count": 3,
     "win_count": 1,
-    "loss_count": 3,
-    "win_rate": 25.0,
-    "avg_return": -3.43,
+    "loss_count": 2,
+    "win_rate": 33.3,
+    "avg_return": -4.23,
     "best_return": 0.48,
     "worst_return": -7.18,
-    "profit_factor": 0.03,
-    "total_return": -13.73,
+    "profit_factor": 0.04,
+    "total_return": -12.68,
     "win_streak": 1,
     "loss_streak": 2
   },
   "cumulative_returns": [
-    {
-      "date": "2026-10-03",
-      "cumulative_return": NaN
-    },
     {
       "date": "2026-10-06",
       "cumulative_return": NaN
